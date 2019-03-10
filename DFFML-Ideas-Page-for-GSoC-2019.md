@@ -12,7 +12,7 @@ DFFML is also a tool for dataset generation. DFFML defines a `Feature` abstract 
 
 We currently have three project ideas, you can read about them and discuss in their respective issues:
 
-1. [GSoC 2019 Project Idea: File Source Compression](https://github.com/intel/dffml/issues/). (Difficulty: easy)
+1. [GSoC 2019 Project Idea: File Source Compression](https://github.com/intel/dffml/issues/15). (Difficulty: easy)
 1. [GSoC 2019 Project Idea: Labeled and Versioned Datasets](https://github.com/intel/dffml/issues/9). (Difficulty: intermediate)
 2. [GSoC 2019 Project Idea: YOLO/darknet Model](https://github.com/intel/dffml/issues/10) (Difficulty: hard)
 
