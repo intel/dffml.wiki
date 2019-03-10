@@ -24,7 +24,7 @@ If you've got a brilliant idea you'd like to propose, please make a new issue wi
 - Make your first contribution!
   - Work on anything labeled [good first issue](https://github.com/intel/dffml/labels/good%20first%20issue).
   - Help us increase the test coverage in any of the packages (check out the python package `coverage` to learn how to do this).
-  - Write a [new feature](https://github.com/intel/dffml/issues/)! Features can do anything you want, see the [new feature guide](https://github.com/intel/dffml/tree/master/docs/tutorial/FEATURE.md) for more info. Make sure to include tests!
+  - Write a [new feature](https://github.com/intel/dffml/issues/13)! Features can do anything you want, see the [new feature guide](https://github.com/intel/dffml/tree/master/docs/tutorial/FEATURE.md) for more info. Make sure to include tests!
 
 ## Writing your GSoC application
 Instructions on [How to apply](http://python-gsoc.org/#apply) can be found on the Python GSoC website.
